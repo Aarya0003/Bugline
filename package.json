@@ -1,0 +1,51 @@
+{
+  "name": "tracemind",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TraceMind \u00e2\u20ac\u201d AI-assisted incident investigation platform on Cloudflare Workers, D1 and Workers AI",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c cyan,magenta \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:web": "vite --config web/vite.config.ts",
+    "dev:api": "wrangler dev --env local --port 8787",
+    "build": "vite build --config web/vite.config.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p web/tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval": "tsx scripts/evaluate.ts",
+    "db:migrate:local": "wrangler d1 migrations apply tracemind --local --env local",
+    "db:migrate:remote": "wrangler d1 migrations apply tracemind --remote",
+    "preview": "npm run build && wrangler dev --env local --port 8787",
+    "deploy": "npm run build && wrangler d1 migrations apply tracemind --remote && wrangler deploy",
+    "dev:api:ai": "wrangler dev --port 8787"
+  },
+  "dependencies": {
+    "hono": "^4.13.23",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tanstack/react-query": "^5.108.4",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "clsx": "^2.1.1",
+    "concurrently": "^10.0.7",
+    "lucide-react": "^1.84.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.3",
+    "recharts": "^3.11.3",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.1"
+  }
+}

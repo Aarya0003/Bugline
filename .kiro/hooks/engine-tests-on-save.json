@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Run engine tests when an investigator changes",
+      "trigger": "PostFileSave",
+      "description": "Re-runs the investigation and AI-integration tests whenever a file in the investigation engine is saved.",
+      "matcher": "worker.src.investigation.[^\\/]+\\.ts$",
+      "action": {
+        "type": "command",
+        "command": "npx vitest run tests/investigation.test.ts tests/ai.test.ts",
+        "timeout": 120
+      }
+    }
+  ]
+}

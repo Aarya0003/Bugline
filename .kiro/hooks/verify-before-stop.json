@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Verify before declaring done",
+      "trigger": "Stop",
+      "description": "Before the agent finishes a turn, require real verification and honest reporting.",
+      "action": {
+        "type": "agent",
+        "prompt": "Before you finish: run `npm run typecheck` and `npm test` (and `npm run eval` if engine or scenario code changed). Report the actual output. Never state that tests pass unless you ran them in this session. Never label rule-based output as AI output."
+      }
+    }
+  ]
+}

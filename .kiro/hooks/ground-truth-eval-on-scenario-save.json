@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Ground-truth evaluation when a scenario changes",
+      "trigger": "PostFileSave",
+      "description": "Replays every scenario with 10 seeds and fails if the top hypothesis no longer matches the known root cause.",
+      "matcher": "worker.src.(simulation|detection).[^\\/]+\\.ts$",
+      "action": {
+        "type": "command",
+        "command": "npm run eval -- 10",
+        "timeout": 120
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tracemind",
+  "main": "worker/src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "observability": { "enabled": true },
+  // React SPA served as Workers static assets; /api/* is routed to the Worker first.
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "tracemind",
+      // Replaced with the real id after `wrangler d1 create tracemind` (see docs/DEPLOYMENT.md).
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // Workers AI. If the binding is missing or a call fails, the engine falls back to rule-based mode and says so.
+  "ai": { "binding": "AI" },
+  "vars": {
+    "APP_ENV": "production",
+    "AI_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "AI_ENABLED": "true"
+  },
+  "env": {
+    // Offline development without a Cloudflare login: identical, but no Workers AI binding
+    // (the AI binding always proxies to Cloudflare). Used by `npm run dev:api`.
+    "local": {
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "tracemind",
+          "database_id": "00000000-0000-0000-0000-000000000000",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "vars": {
+        "APP_ENV": "development",
+        "AI_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "AI_ENABLED": "false"
+      }
+    }
+  }
+}

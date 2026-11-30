@@ -1,0 +1,6 @@
+# Copy to .dev.vars for local development (never commit .dev.vars).
+# Token required for POST /api/admin/reset. Leave unset to disable the reset endpoint.
+ADMIN_TOKEN=change-me-local-only
+# Set to "false" to force the rule-based engine locally (Workers AI calls need a Cloudflare login even in dev).
+AI_ENABLED=false
+APP_ENV=development

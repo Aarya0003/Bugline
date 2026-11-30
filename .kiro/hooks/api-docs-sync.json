@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Keep API docs in sync with routes",
+      "trigger": "PostFileSave",
+      "description": "When an API route changes, remind the agent to update the OpenAPI document and docs/API.md.",
+      "matcher": "worker.src.routes.[^\\/]+\\.ts$",
+      "action": {
+        "type": "agent",
+        "prompt": "An API route file was just saved. Check whether any endpoint, parameter, request body or status code changed. If so, update worker/src/openapi.ts and docs/API.md in the same change, and add or adjust a case in tests/api.test.ts."
+      }
+    }
+  ]
+}
