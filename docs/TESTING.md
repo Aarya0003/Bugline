@@ -54,4 +54,4 @@ Additional checks performed:
 ## Honest caveats
 
 - The scenarios and the engine were developed together. 100% accuracy shows the engine handles these three failure modes and their decoys across many random seeds; it does **not** prove accuracy on real-world incidents.
-- The AI step is unit-tested with a mocked runner; real Workers AI behaviour was verified on the live deployment (below). Model output can vary between runs.
+- The AI step is unit-tested with a mocked runner; real Workers AI behaviour was verified on the live deployment (see above). Model output can vary between runs.
