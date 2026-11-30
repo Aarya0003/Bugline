@@ -41,7 +41,17 @@ Additional checks performed:
 - Browser verification with Playwright at 1440 px and 375 px: all seven pages render with no console errors and no horizontal overflow; the approve → execute remediation flow was driven through the UI.
 - `actionlint` and `zizmor` on the CI workflow: no findings.
 
+## Live deployment verification (2026-11-30, https://tracemind.tracemind.workers.dev)
+
+- `GET /api/health` → `db: true`, `ai: { bound: true, enabled: true, model: "@cf/meta/llama-3.3-70b-instruct-fp8-fast" }`.
+- `POST /api/bootstrap` × 6 → 11 incidents seeded (9 resolved, 2 active), MTTR 60 min, 10 seeded investigations, 100% ground-truth match.
+- Live SSE investigation of the open *bad-deploy* incident: 1 started, 20 step, 13 finding, 2 hypotheses, 1 report events in 15.5 s. AI step **completed in 14.5 s**; report `engine: ai-assisted`; AI adjustments +0.10 / −0.05 (within ±0.15); top hypothesis *Regression introduced by payment-service v2.14.0* at 83%, matching ground truth.
+- Live replay of *cache-failure* → new incident → `ai-assisted` report, top hypothesis *Cache failure on redis-cache shifting load onto postgres-primary* (82%), matching ground truth.
+- Remediation gate live: execute before approval → 409; approve with typed id → `approved`; execute → `executed`, incident `mitigated`.
+- Security live: cross-origin POST → 403; admin reset without token → 401.
+- Browser (Playwright, 1440 px): incident page renders, 10/10 steps completed, 0 console errors.
+
 ## Honest caveats
 
 - The scenarios and the engine were developed together. 100% accuracy shows the engine handles these three failure modes and their decoys across many random seeds; it does **not** prove accuracy on real-world incidents.
-- The AI step is tested with a mocked runner. Real Workers AI output quality depends on the model and was verified only on the live deployment (see README).
+- The AI step is unit-tested with a mocked runner; real Workers AI behaviour was verified on the live deployment (below). Model output can vary between runs.

@@ -2,7 +2,7 @@
 
 **AI-assisted incident investigation on Cloudflare.** Monitoring tells you *that* checkout is failing. TraceMind tells you *why*: it correlates logs, metrics, distributed traces, deployments and the service dependency graph, ranks root-cause hypotheses with the evidence for **and against** each one, and proposes remediation that a human must approve.
 
-> **Live demo:** _not deployed yet — see [Deployment](#deployment)_
+> **Live demo:** https://tracemind.tracemind.workers.dev  ·  **Repository:** https://github.com/Aarya0003/TraceMind
 > All telemetry in the demo is **simulated** by reproducible scenario replays and labelled as such.
 
 ![Incident investigation](docs/screenshots/investigation.png)
@@ -119,7 +119,7 @@ React 19 · TypeScript 7 · Vite 8 · Tailwind CSS 4 · React Router 8 · TanSta
 ## Getting started
 
 ```bash
-git clone https://github.com/<you>/TraceMind.git && cd TraceMind
+git clone https://github.com/Aarya0003/TraceMind.git && cd TraceMind
 npm install
 cp .dev.vars.example .dev.vars          # local-only values, git-ignored
 npm run db:migrate:local                # create the local D1 schema
@@ -165,7 +165,7 @@ Latest local run: **50/50 tests passed**; ground-truth evaluation **100% top-1**
 OpenAPI 3.1 at `/api/openapi.json`; human-readable reference in [docs/API.md](docs/API.md). Example:
 
 ```bash
-curl -N -X POST https://<host>/api/incidents/INC-1011/investigations   # live SSE stream
+curl -N -X POST https://tracemind.tracemind.workers.dev/api/incidents/INC-1011/investigations   # live SSE stream
 ```
 
 ## Security

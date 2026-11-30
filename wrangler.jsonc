@@ -3,6 +3,7 @@
   "name": "tracemind",
   "main": "worker/src/index.ts",
   "compatibility_date": "2026-11-01",
+  "send_metrics": false,
   "observability": { "enabled": true },
   // React SPA served as Workers static assets; /api/* is routed to the Worker first.
   "assets": {
@@ -15,8 +16,8 @@
     {
       "binding": "DB",
       "database_name": "tracemind",
-      // Replaced with the real id after `wrangler d1 create tracemind` (see docs/DEPLOYMENT.md).
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      // Created with `wrangler d1 create tracemind`. Replace with your own id when deploying a fork (see docs/DEPLOYMENT.md).
+      "database_id": "cca24d18-58fa-4e7d-9e17-93d3d55a7f52",
       "migrations_dir": "migrations"
     }
   ],

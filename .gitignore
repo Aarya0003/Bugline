@@ -17,3 +17,4 @@ test-results/
 # NOTE: .kiro/ is intentionally tracked (Kiro specs, steering, hooks).
 # Local Cloudflare API token file (never commit)
 .cloudflare-token
+.admin-token

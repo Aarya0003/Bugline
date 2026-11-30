@@ -77,7 +77,7 @@
   - [x] 7.5 Verify desktop (1440 px) and mobile (375 px) rendering in a real browser
     - _Requirements: 1.1_
 
-- [ ] 8. Deployment
-  - [ ] 8.1 Create the remote D1 database and set its id in `wrangler.jsonc`
-  - [ ] 8.2 Apply remote migrations, set `ADMIN_TOKEN` secret, `wrangler deploy`
-  - [ ] 8.3 Verify the live URL end to end (bootstrap, investigate, remediation)
+- [x] 8. Deployment
+  - [x] 8.1 Create the remote D1 database and set its id in `wrangler.jsonc`
+  - [x] 8.2 Apply remote migrations, set `ADMIN_TOKEN` secret, `wrangler deploy`
+  - [x] 8.3 Verify the live URL end to end (bootstrap, investigate, remediation)
