@@ -130,7 +130,7 @@ export function buildIncidentFromSignals(signals: DetectionSignal[], stepMs = 60
   const fmt = (s: DetectionSignal) => `${RULE_LABEL[s.rule] ?? s.rule} on ${s.service}: ${s.observed}${s.unit === "%" ? "%" : ` ${s.unit}`} (threshold ${s.threshold}${s.unit === "%" ? "%" : ` ${s.unit}`}, baseline ${s.baseline})`;
   const others = signals.length - 1;
   const title = `${RULE_LABEL[primary.rule]} on ${primary.service}${others > 0 ? ` (+${others} related alert${others > 1 ? "s" : ""})` : ""}`;
-  const description = `Detected automatically by TraceMind monitors. ${signals.length} alert rule(s) fired across ${affectedServices.length} service(s):\n${signals.map((s) => `• ${fmt(s)}`).join("\n")}`;
+  const description = `Detected automatically by Bugline monitors. ${signals.length} alert rule(s) fired across ${affectedServices.length} service(s):\n${signals.map((s) => `• ${fmt(s)}`).join("\n")}`;
   const detectedAt = Math.min(...signals.map((s) => s.firedAt));
   return {
     title,

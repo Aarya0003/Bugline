@@ -1,4 +1,4 @@
-# TraceMind API
+# Bugline API
 
 Base path: `/api`. All responses are JSON unless noted. The machine-readable description is served at **`GET /api/openapi.json`** (OpenAPI 3.1).
 

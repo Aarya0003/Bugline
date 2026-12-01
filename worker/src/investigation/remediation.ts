@@ -2,7 +2,7 @@ import type { Finding, Hypothesis, RemediationProposal } from "../../../shared/t
 
 /**
  * Maps hypotheses to SAFE, human-approved remediation proposals.
- * `commandPreview` is shown to the operator for review; TraceMind never executes it.
+ * `commandPreview` is shown to the operator for review; Bugline never executes it.
  */
 export function proposeRemediations(hypotheses: Hypothesis[], findings: Finding[]): RemediationProposal[] {
   const byId = new Map(findings.map((f) => [f.id, f]));

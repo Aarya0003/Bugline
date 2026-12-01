@@ -1,7 +1,7 @@
 /**
  * Minimal Cloudflare D1 implementation backed by Node's built-in SQLite (node:sqlite).
  * Executes the real migration SQL, so repository queries are tested against a real SQLite engine
- * (D1 is SQLite). Only the subset of the D1 API used by TraceMind is implemented.
+ * (D1 is SQLite). Only the subset of the D1 API used by Bugline is implemented.
  */
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";

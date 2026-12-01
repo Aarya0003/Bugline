@@ -1,4 +1,4 @@
-// Shared domain model for TraceMind (used by the Worker API and the React UI).
+// Shared domain model for Bugline (used by the Worker API and the React UI).
 
 export type Severity = "critical" | "high" | "medium" | "low";
 export type IncidentStatus = "open" | "investigating" | "identified" | "mitigated" | "resolved";

@@ -2,7 +2,7 @@
   "name": "tracemind",
   "version": "1.0.0",
   "private": true,
-  "description": "TraceMind \u00e2\u20ac\u201d AI-assisted incident investigation platform on Cloudflare Workers, D1 and Workers AI",
+  "description": "Bugline \u00e2\u20ac\u201d AI-assisted incident investigation platform on Cloudflare Workers, D1 and Workers AI",
   "license": "MIT",
   "type": "module",
   "scripts": {

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-TraceMind is demonstrated and evaluated on simulated incidents whose root cause is known. This spec covers the deterministic telemetry generator, the three incident scenarios, the monitors that turn telemetry into incidents, replay, demo-data seeding and ground-truth evaluation.
+Bugline is demonstrated and evaluated on simulated incidents whose root cause is known. This spec covers the deterministic telemetry generator, the three incident scenarios, the monitors that turn telemetry into incidents, replay, demo-data seeding and ground-truth evaluation.
 
 ## Requirements
 

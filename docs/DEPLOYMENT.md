@@ -1,6 +1,6 @@
-# Deploying TraceMind to Cloudflare
+# Deploying Bugline to Cloudflare
 
-TraceMind deploys as **one Cloudflare Worker** that serves the API and the React SPA (Workers Static Assets), backed by **D1** and optionally **Workers AI**. Everything used here is available on the Workers free plan.
+Bugline deploys as **one Cloudflare Worker** that serves the API and the React SPA (Workers Static Assets), backed by **D1** and optionally **Workers AI**. Everything used here is available on the Workers free plan.
 
 ## Prerequisites
 

@@ -1,6 +1,6 @@
 ---
 name: scenario-author
-description: Designs new simulated incident scenarios for TraceMind (telemetry effects, logs, traces, deployments, decoys and ground truth). Use it when you want another reproducible incident to demo or evaluate against.
+description: Designs new simulated incident scenarios for Bugline (telemetry effects, logs, traces, deployments, decoys and ground truth). Use it when you want another reproducible incident to demo or evaluate against.
 tools: ["read", "write", "shell"]
 ---
 

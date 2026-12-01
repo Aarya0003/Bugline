@@ -2,7 +2,7 @@
 
 ## Introduction
 
-TraceMind helps on-call engineers find *why* a production incident happened. It correlates logs, metrics, distributed traces, deployment events and service dependencies, ranks root-cause hypotheses with explicit supporting and contradicting evidence, and proposes remediation that a human must approve. This spec covers the incident lifecycle, the investigation engine, the AI review step, remediation, history and the dashboard. Scenario simulation is specified separately in `../scenario-simulation`.
+Bugline helps on-call engineers find *why* a production incident happened. It correlates logs, metrics, distributed traces, deployment events and service dependencies, ranks root-cause hypotheses with explicit supporting and contradicting evidence, and proposes remediation that a human must approve. This spec covers the incident lifecycle, the investigation engine, the AI review step, remediation, history and the dashboard. Scenario simulation is specified separately in `../scenario-simulation`.
 
 ## Requirements
 

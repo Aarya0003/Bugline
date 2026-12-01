@@ -22,7 +22,7 @@ function Logo() {
         <path d="M5 20h5l3-9 4 13 3-8h7" fill="none" stroke="#8EA8FF" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
         <circle cx="17" cy="24" r="2.2" fill="#F2B45C" />
       </svg>
-      <span className="text-[15px] font-semibold tracking-tight">TraceMind</span>
+      <span className="text-[15px] font-semibold tracking-tight">Bugline</span>
     </div>
   );
 }

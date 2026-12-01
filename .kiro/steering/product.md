@@ -2,9 +2,9 @@
 inclusion: always
 ---
 
-# Product: TraceMind
+# Product: Bugline
 
-TraceMind is an incident investigation platform. Monitoring tells engineers *that* something broke; TraceMind explains *why*, by correlating logs, metrics, distributed traces, deployment events and the service dependency graph, then ranking evidence-backed root-cause hypotheses.
+Bugline is an incident investigation platform. Monitoring tells engineers *that* something broke; Bugline explains *why*, by correlating logs, metrics, distributed traces, deployment events and the service dependency graph, then ranking evidence-backed root-cause hypotheses.
 
 ## Users
 - On-call engineers who need a defensible root cause within minutes.

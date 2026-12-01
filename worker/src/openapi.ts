@@ -4,11 +4,11 @@ const json = (description: string) => ({ description, content: { "application/js
 const idParam = (name: string, description: string) => ({ name, in: "path", required: true, schema: { type: "string" }, description });
 const q = (name: string, description: string, schema: Record<string, unknown> = { type: "string" }) => ({ name, in: "query", required: false, schema, description });
 
-/** Hand-maintained OpenAPI 3.1 description of the TraceMind API (served at /api/openapi.json). */
+/** Hand-maintained OpenAPI 3.1 description of the Bugline API (served at /api/openapi.json). */
 export const openapi = {
   openapi: "3.1.0",
   info: {
-    title: "TraceMind API",
+    title: "Bugline API",
     version: APP_VERSION,
     description:
       "AI-assisted incident investigation API. All telemetry is SIMULATED demo data. There is no end-user authentication in demo mode; only /api/admin/* is protected (Bearer ADMIN_TOKEN). Remediation execution is always simulated.",

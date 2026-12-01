@@ -1,4 +1,6 @@
-# Kiroween 2026 submission kit — TraceMind
+# Kiroween 2026 submission kit — Bugline
+
+> Product renamed from TraceMind to Bugline on 1 Dec 2026. The live URL and the repository still use the old `tracemind` / `TraceMind` name.
 
 Copy each section into the matching Devpost field. Fill in the **[brackets]** yourself; the Kiro section must describe what *you* actually did in Kiro.
 
@@ -8,7 +10,7 @@ Copy each section into the matching Devpost field. Fill in the **[brackets]** yo
 - **Demo video:** [paste your YouTube link after uploading]
 
 ## Tagline (one line)
-AI-assisted incident investigation: TraceMind tells you *why* production broke, with evidence for and against every hypothesis.
+AI-assisted incident investigation: Bugline tells you *why* production broke, with evidence for and against every hypothesis.
 
 ## Inspiration
 At 3 AM, alerts tell you *that* checkout is failing, not *why*. Engineers jump between dashboards, log search, trace viewers and deploy history, lining up timestamps by hand. We wanted a tool that runs that investigation systematically and shows its work, without ever taking the fix out of human hands.

@@ -1,6 +1,8 @@
-# TraceMind
+# Bugline
 
-**AI-assisted incident investigation on Cloudflare.** Monitoring tells you *that* checkout is failing. TraceMind tells you *why*: it correlates logs, metrics, distributed traces, deployments and the service dependency graph, ranks root-cause hypotheses with the evidence for **and against** each one, and proposes remediation that a human must approve.
+*(formerly TraceMind)*
+
+**AI-assisted incident investigation on Cloudflare.** Monitoring tells you *that* checkout is failing. Bugline tells you *why*: it correlates logs, metrics, distributed traces, deployments and the service dependency graph, ranks root-cause hypotheses with the evidence for **and against** each one, and proposes remediation that a human must approve.
 
 > **Live demo:** https://tracemind.tracemind.workers.dev  ·  **Repository:** https://github.com/Aarya0003/TraceMind
 > All telemetry in the demo is **simulated** by reproducible scenario replays and labelled as such.
@@ -13,7 +15,7 @@
 
 During an incident, engineers jump between dashboards, log search, trace viewers and deploy history, trying to line up timestamps by hand. Alerts fire on symptoms (the gateway's 5xx rate), not causes (a slow query, a bad deploy, a cold cache). The first 20 minutes are spent forming and discarding hypotheses that a machine could have checked.
 
-TraceMind runs that investigation systematically and shows its work.
+Bugline runs that investigation systematically and shows its work.
 
 ## Features
 
@@ -189,7 +191,7 @@ curl -N -X POST https://tracemind.tracemind.workers.dev/api/incidents/INC-1011/i
 - OpenTelemetry (OTLP) ingestion and connectors for Prometheus, Loki, Tempo, Datadog
 - Online anomaly detection on live streams (Workers + Durable Objects for per-service state)
 - Learning from resolved incidents: weight tuning from post-mortem labels
-- Slack / PagerDuty integration for incident updates, with approvals still in TraceMind
+- Slack / PagerDuty integration for incident updates, with approvals still in Bugline
 - Real remediation adapters (Argo Rollouts, feature flags) behind Cloudflare Access with per-action RBAC
 - Change-risk scoring for deploys before they ship
 

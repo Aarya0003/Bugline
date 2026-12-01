@@ -54,7 +54,7 @@ function ActionRow({ action: a, incidentId }: { action: RemediationAction; incid
       </div>
       <p className="mt-0.5 text-[12px] text-muted">{a.description}</p>
       <pre className="mt-2 overflow-x-auto rounded-md border border-line-soft bg-ink px-2.5 py-1.5 font-mono text-[11.5px] leading-relaxed text-fg/85" aria-label="Command preview (never executed)">{a.commandPreview}</pre>
-      <p className="mt-1 text-[11px] text-faint">Preview only — TraceMind does not run commands against real systems.</p>
+      <p className="mt-1 text-[11px] text-faint">Preview only — Bugline does not run commands against real systems.</p>
 
       {a.status === "proposed" && !confirming && (
         <div className="mt-2 flex gap-2">
